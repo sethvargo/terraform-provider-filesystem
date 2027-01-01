@@ -1,3 +1,5 @@
+version: 2
+
 before:
   hooks:
     - 'go mod tidy'
@@ -28,12 +30,13 @@ builds:
     - 'arm'
     - 'arm64'
   ignore:
-    - goos: darwin
+    - goos: 'darwin'
       goarch: '386'
   binary: '{{ .ProjectName }}_v{{ .Version }}'
 
 archives:
-- format: 'zip'
+- formats:
+    - 'zip'
   name_template: '{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}'
 
 checksum:
