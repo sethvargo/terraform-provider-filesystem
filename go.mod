@@ -1,6 +1,6 @@
 module github.com/sethvargo/terraform-provider-filesystem
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
